@@ -15,7 +15,7 @@ export default function Home() {
       }}
     >
       <Confetti recycle={false} />
-      🚧 Em construção
+      🚧 Quebrado de propósito
     </div>
   );
 }
