@@ -4,6 +4,7 @@ const url = "http://localhost:3100";
 let server;
 
 export async function setup() {
+  process.loadEnvFile(".env.development");
   server = spawn(
     "node",
     ["node_modules/next/dist/bin/next", "start", "-p", "3100"],
